@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="Space_Invaders">
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Disparo_Inimigo:inst12|lpm_divide:Mod2" CBX_FILE_NAME="lpm_divide_45m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|HighScores:inst16|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_65m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Jogo:inst10|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_0dm.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|lpm_mux3:inst32|LPM_MUX:lpm_mux_component" CBX_FILE_NAME="mux_a3e.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|lpm_ram_dp0:inst3|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_6go1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Char_ROM:inst6|LPM_ROM:char_gen_rom|altrom:srom|altsyncram:rom_block" CBX_FILE_NAME="altsyncram_6401.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Disparo_Inimigo:inst12|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_25m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Ecra_Lose:inst13|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_0dm.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Ecra_Win:inst14|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_0dm.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Jogo:inst10|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_65m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|lpm_mux2:inst29|LPM_MUX:lpm_mux_component" CBX_FILE_NAME="mux_n4e.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Disparo_Inimigo:inst12|lpm_divide:Mod1" CBX_FILE_NAME="lpm_divide_45m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Ecra_Lose:inst13|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_65m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|Ecra_Win:inst14|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_65m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Space_Invaders|HighScores:inst16|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_0dm.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

@@ -1,0 +1,86 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tsu
+Slack          : N/A
+Required Time  : None
+Actual Time    : 4.939 ns
+From           : PS2_CLK
+To             : keyboard:inst17|filter[7]
+From Clock     : --
+To Clock       : CLOCK_50
+Failed Paths   : 0
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 11.047 ns
+From           : lpm_dff0:inst19|lpm_ff:lpm_ff_component|dffs[1]
+To             : HEX0[0]
+From Clock     : CLOCK_50
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case th
+Slack          : N/A
+Required Time  : None
+Actual Time    : -2.174 ns
+From           : PS2_DAT
+To             : keyboard:inst17|SHIFTIN[8]
+From Clock     : --
+To Clock       : CLOCK_50
+Failed Paths   : 0
+
+Type           : Clock Setup: 'CLOCK_50'
+Slack          : 0.800 ns
+Required Time  : 50.00 MHz ( period = 20.000 ns )
+Actual Time    : N/A
+From           : VGA_SYNC:inst|pixel_column[5]
+To             : Jogo:inst10|score[1]
+From Clock     : VGA_SYNC:inst|video_PLL:video_PLL_inst|altpll:altpll_component|_clk0
+To Clock       : CLOCK_50
+Failed Paths   : 0
+
+Type           : Clock Setup: 'VGA_SYNC:inst|video_PLL:video_PLL_inst|altpll:altpll_component|_clk0'
+Slack          : 4.949 ns
+Required Time  : 25.00 MHz ( period = 40.000 ns )
+Actual Time    : N/A
+From           : Jogo:inst10|color[1]
+To             : VGA_SYNC:inst|green_out
+From Clock     : CLOCK_50
+To Clock       : VGA_SYNC:inst|video_PLL:video_PLL_inst|altpll:altpll_component|_clk0
+Failed Paths   : 0
+
+Type           : Clock Hold: 'CLOCK_50'
+Slack          : -3.958 ns
+Required Time  : 50.00 MHz ( period = 20.000 ns )
+Actual Time    : N/A
+From           : Nave:inst4|pos_nav_p3[5]
+To             : Disparo:inst9|tiro_pos[5]
+From Clock     : CLOCK_50
+To Clock       : CLOCK_50
+Failed Paths   : 94
+
+Type           : Clock Hold: 'VGA_SYNC:inst|video_PLL:video_PLL_inst|altpll:altpll_component|_clk0'
+Slack          : 0.521 ns
+Required Time  : 25.00 MHz ( period = 40.000 ns )
+Actual Time    : N/A
+From           : VGA_SYNC:inst|vert_sync
+To             : VGA_SYNC:inst|vert_sync_out
+From Clock     : VGA_SYNC:inst|video_PLL:video_PLL_inst|altpll:altpll_component|_clk0
+To Clock       : VGA_SYNC:inst|video_PLL:video_PLL_inst|altpll:altpll_component|_clk0
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 94
+
+--------------------------------------------------------------------------------------
+

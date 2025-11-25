@@ -1,0 +1,309 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+entity Ecra_Jogo is
+port
+(
+	clock: in std_logic;
+	out_pos: out std_logic_vector(11 downto 0);
+	in_pos : in std_logic_vector (11 downto 0);
+	color : out std_logic_vector(2 downto 0);
+	in_state: in std_logic_vector (1 downto 0)
+);
+end Ecra_Jogo;
+
+architecture behavior of Ecra_Jogo is
+
+begin
+	process (in_state)
+		variable flag : STD_LOGIC :='0';
+		begin
+		if (falling_edge(clock) and in_state = "01") then
+			case in_pos is
+------------------------ SCORE: XXX -------------------------------
+--- Linha 1 <= Coluna 2 até 10
+---------------- Primeira Linha de Inimigos ---------------------------------------
+				--Primeiro inimigo 
+				when b"000100000010" => 
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)
+				when b"000100000011" =>
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)					
+				when b"000100000100" =>
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)
+				-- Segundo Inimigo
+				when b"000100000111" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100001000" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100001001" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Terceiro Inimigo		 					
+				when b"000100001100" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100001101" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100001110" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Quarto Inimigo		 					
+				when b"000100010001" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100010010" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100010011" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Quinto Inimigo		 					
+				when b"000100010110" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100010111" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100011000" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Sexto Inimigo		 					
+				when b"000100011011" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100011100" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100011101" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Sétimo Inimigo		 					
+				when b"000100100000" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100100001" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100100010" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Oitavo Inimigo		 					
+				when b"000100100101" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100100110" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000100100111" =>
+					out_pos <= in_pos;
+					color <="111";
+---------------- Segunda Linha de Inimigos ---------------------------------------					 					 
+				--Primeiro inimigo 
+				when b"000111000010" => 
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)
+				when b"000111000011" =>
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)					
+				when b"000111000100" =>
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)
+				-- Segundo Inimigo
+				when b"000111000111" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111001000" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111001001" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Terceiro Inimigo		 					
+				when b"000111001100" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111001101" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111001110" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Quarto Inimigo		 					
+				when b"000111010001" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111010010" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111010011" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Quinto Inimigo		 					
+				when b"000111010110" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111010111" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111011000" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Sexto Inimigo		 					
+				when b"000111011011" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111011100" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111011101" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Sétimo Inimigo		 					
+				when b"000111100000" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111100001" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111100010" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Oitavo Inimigo		 					
+				when b"000111100101" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111100110" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"000111100111" =>
+					out_pos <= in_pos;
+					color <="111"; 				
+
+---------------- Terceira Linha de Inimigos ---------------------------------------					 					 
+				--Primeiro inimigo 
+				when b"001010000010" => 
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)
+				when b"001010000011" =>
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)					
+				when b"001010000100" =>
+					out_pos <= in_pos;
+					color <="111"; -- Cor do inimigo (branco)
+				-- Segundo Inimigo
+				when b"001010000111" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010001000" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010001001" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Terceiro Inimigo		 					
+				when b"001010001100" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010001101" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010001110" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Quarto Inimigo		 					
+				when b"001010010001" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010010010" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010010011" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Quinto Inimigo		 					
+				when b"001010010110" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010010111" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010011000" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Sexto Inimigo		 					
+				when b"001010011011" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010011100" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010011101" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Sétimo Inimigo		 					
+				when b"001010100000" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010100001" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010100010" =>
+					out_pos <= in_pos;
+					color <="111";
+				-- Oitavo Inimigo		 					
+				when b"001010100101" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010100110" =>
+					out_pos <= in_pos;
+					color <="111";
+				when b"001010100111" =>
+					out_pos <= in_pos;
+					color <="111";
+
+------------------ Nave Espacial -----------------------
+				--Primeiro inimigo 
+				when b"011010010101" => 
+					out_pos <= in_pos;
+					color <="100"; 
+				when b"011011010101" =>
+					out_pos <= in_pos;
+					color <="100"; 					
+				when b"011100010101" =>
+					out_pos <= in_pos;
+					color <="100"; 
+				when b"011011010100" =>
+					out_pos <= in_pos;
+					color <="100"; 					
+				when b"011011010110" =>
+					out_pos <= in_pos;
+					color <="100"; 
+				when b"011100010100" =>
+					out_pos <= in_pos;
+					color <="100"; 
+				when b"011100010011" =>
+					out_pos <= in_pos;
+					color <="100"; 
+				when b"011100010110" =>
+					out_pos <= in_pos;
+					color <="100"; 
+				when b"011100010111" =>
+					out_pos <= in_pos;
+					color <="100"; 										
+--------------------------------------------------------			
+				when others =>
+					out_pos <= in_pos;
+					color <= "000";
+			end case;
+---------------------------------------------------------------------
+			
+		end if;
+		end process;
+end behavior;
